@@ -1,0 +1,5 @@
+# local environment variables
+/tests/k6/configs/config.json
+
+# several
+/public-report
